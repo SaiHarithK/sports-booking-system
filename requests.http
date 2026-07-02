@@ -1,0 +1,10 @@
+POST http://localhost:8080/fields
+Content-Type: application/json
+
+{
+  "name": "Turf A",
+  "category": "FOOTBALL",
+  "location": "Bangalore",
+  "indoor": false,
+  "price": 1200
+}
